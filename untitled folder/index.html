@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOIR Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h1>NOIR<span>.</span></h1>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#reservation" class="nav-btn">Book a Table</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="subtitle">WELCOME TO NOIR</p>
+            <h2>Fine Dining.<br><span>Perfect Moments.</span></h2>
+            <p class="description">
+                Experience exceptional food, elegant atmosphere
+                and unforgettable moments.
+            </p>
+            <a href="#menu" class="main-btn">Explore Menu</a>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-image"></div>
+
+        <div class="about-text">
+            <p class="subtitle">OUR STORY</p>
+            <h2>More Than Just<br>A Restaurant</h2>
+            <p>
+                At NOIR, we believe that great food brings people
+                together. Our chefs combine fresh ingredients,
+                creativity and passion to create unforgettable dishes.
+            </p>
+            <a href="#menu" class="main-btn">Discover More</a>
+        </div>
+    </section>
+
+    <section class="menu" id="menu">
+        <p class="subtitle">OUR SPECIALTIES</p>
+        <h2>Popular Dishes</h2>
+
+        <div class="menu-container">
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=600" alt="Steak">
+                <h3>Premium Steak</h3>
+                <p>Grilled beef with special sauce.</p>
+                <span>65 GEL</span>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=600" alt="Pasta">
+                <h3>Italian Pasta</h3>
+                <p>Fresh pasta with creamy sauce.</p>
+                <span>32 GEL</span>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=600" alt="Salad">
+                <h3>Fresh Salad</h3>
+                <p>Fresh vegetables and olive oil.</p>
+                <span>25 GEL</span>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="reservation" id="reservation">
+        <p class="subtitle">YOUR EVENING STARTS HERE</p>
+        <h2>Reserve Your Table</h2>
+        <p>Join us for an unforgettable dining experience.</p>
+
+        <form id="bookingForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <input type="date" id="date" required>
+            <button type="submit" class="main-btn">Book Now</button>
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+    <footer id="contact">
+        <h2>NOIR<span>.</span></h2>
+        <p>Elegant dining. Exceptional taste.</p>
+        <p>Tbilisi, Georgia | +995 555 123 456</p>
+        <p class="copyright">© 2026 NOIR Restaurant. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
