@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KOSHKA</title>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@500&family=Noto+Sans+Georgian:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.dataset.theme = localStorage.kth || 'light'</script>
+</head>
+<body>
+<header class="top">
+  <button id="burger" class="burger" aria-label="Menu"><i></i><i></i></button>
+  <a class="logo" href="#">KOSHKA</a>
+  <nav class="side">
+    <input id="search" type="search" data-p="search" aria-label="Search">
+    <button id="bagBtn"><span data-t="bag"></span><b id="count">0</b></button>
+    <button id="loginBtn" data-t="login"></button>
+    <button id="helpBtn" data-t="help"></button>
+  </nav>
+</header>
+
+<aside id="menu"><nav id="menuNav"></nav></aside>
+
+<section class="hero">
+  <video src="images/hero.mp4" autoplay muted loop playsinline onerror="this.remove()"></video>
+  <h1 data-t="hero"></h1>
+  <a class="next" href="#shop" aria-label="Shop">
+    <svg width="36" height="16" viewBox="0 0 36 16" fill="none" stroke="currentColor">
+      <path d="M0 8h34M27 1l7 7-7 7"/>
+    </svg>
+  </a>
+</section>
+
+<main class="shop" id="shop">
+  <nav id="cats"></nav>
+  <div id="grid"></div>
+</main>
+
+<footer>
+  <span>© 2026 KOSHKA</span><br>
+  <a href="https://www.pexels.com" target="_blank" rel="noopener">Photos by Pexels / Unsplash</a>
+</footer>
+
+<div class="tools">
+  <div id="langList"></div>
+  <button id="themeBtn" aria-label="Black / White">◐</button>
+  <button id="flagBtn" aria-label="Language"><img id="flag" alt=""></button>
+</div>
+
+<dialog id="bag">
+  <button class="x" data-close aria-label="Close">✕</button>
+  <h2 data-t="bag"></h2>
+  <div id="lines"></div>
+  <p id="total"></p>
+  <p id="pay"></p>
+  <button id="checkout" class="btn" data-t="checkout"></button>
+</dialog>
+
+<dialog id="auth">
+  <button class="x" data-close aria-label="Close">✕</button>
+  <div id="acc" hidden>
+    <h2 data-t="account"></h2>
+    <p id="accInfo"></p><br>
+    <button id="logout" class="btn" data-t="logout"></button>
+  </div>
+  <div id="forms">
+    <div class="tabs">
+      <button class="on" data-tab="l" data-t="signin"></button>
+      <button data-tab="r" data-t="register"></button>
+    </div>
+    <form id="login">
+      <input name="email" type="email" required data-p="email" autocomplete="email">
+      <input name="pw" type="password" required data-p="pwd" autocomplete="current-password">
+      <p class="err"></p>
+      <button class="btn" data-t="signin"></button>
+    </form>
+    <form id="reg" hidden>
+      <div class="two">
+        <input name="fn" required data-p="fn" autocomplete="given-name">
+        <input name="ln" required data-p="ln" autocomplete="family-name">
+      </div>
+      <input name="email" type="email" required data-p="email" autocomplete="email">
+      <input name="pw" type="password" minlength="8" required data-p="pw" autocomplete="new-password">
+      <fieldset>
+        <legend data-t="card"></legend>
+        <input name="num" inputmode="numeric" data-p="num" autocomplete="cc-number">
+        <div class="two">
+          <input name="exp" data-p="exp" autocomplete="cc-exp">
+          <input name="cvc" inputmode="numeric" maxlength="4" data-p="cvc" autocomplete="cc-csc">
+        </div>
+        <small data-t="cardnote"></small>
+      </fieldset>
+      <p class="err"></p>
+      <button class="btn" data-t="create"></button>
+    </form>
+  </div>
+</dialog>
+
+<dialog id="sup">
+  <button class="x" data-close aria-label="Close">✕</button>
+  <h2 data-t="support"></h2>
+  <form>
+    <input name="name" required data-p="fn">
+    <input name="email" type="email" required data-p="email">
+    <textarea name="msg" rows="5" required data-p="msg"></textarea>
+    <button class="btn" data-t="send"></button>
+  </form>
+</dialog>
+
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
